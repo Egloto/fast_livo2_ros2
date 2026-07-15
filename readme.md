@@ -69,3 +69,5 @@ cd /home/egloto/fast_livo2_ros2
 source install/setup.bash
 python3 bag_bridge.py CBD_Building_01.bag
 ```
+
+> 测试用 bag 文件下载：[Google Drive](https://drive.google.com/drive/folders/1bf5LQ8iSxw-fD8BObZmouw7lRxNacfrA)
