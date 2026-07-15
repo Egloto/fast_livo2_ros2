@@ -1,6 +1,7 @@
 # FAST-LIVO2 ROS2
 
 ROS2 Humble 移植版 FAST-LIVO2（LiDAR-Inertial-Visual Odometry），包含 ROS1 bag 桥接工具。
+基于 [FAST-LIVO2_ROS2](https://github.com/Vulcan-YJX/FAST-LIVO2_ROS2) 修改，感谢原作者 [Vulcan-YJX](https://github.com/Vulcan-YJX)。
 
 ## 1. 代码修复
 
